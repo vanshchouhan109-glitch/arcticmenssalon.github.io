@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arctic Men's Salon | Jodhpur's Premium Grooming</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap');
+        
+        .hero-bg video {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            object-fit: cover;
+            z-index: -1;
+            filter: brightness(0.65);
+        }
+        
+        .tail-container {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .logo-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .service-card {
+            transition: all 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.4);
+        }
+
+        .discount-badge {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+    </style>
+</head>
+<body class="tail-container bg-zinc-950 text-white">
+    <!-- NAVBAR -->
+    <nav class="bg-zinc-950 border-b border-zinc-800 fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <!-- REPLACE WITH YOUR LOGO -->
+                <img src="https://i.ibb.co/your-logo-link-here/shop-logo.jpg" 
+                     alt="Arctic Men's Salon Logo" class="h-12 w-auto">
+                <!-- Upload your "shop logo .jpeg" to https://imgbb.com and paste the direct link above -->
+            </div>
+            
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <a href="#services" class="hover:text-cyan-400 transition">Services</a>
+                <a href="#about" class="hover:text-cyan-400 transition">About</a>
+                <a href="#gallery" class="hover:text-cyan-400 transition">Gallery</a>
+                <a href="#book" class="hover:text-cyan-400 transition">Book Now</a>
+            </div>
+            
+            <a href="tel:9413872260" 
+               class="bg-cyan-500 hover:bg-cyan-400 transition text-black font-semibold px-6 py-3 rounded-full flex items-center gap-2 text-sm">
+                <i class="fa-solid fa-phone"></i> 94138 72260
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO WITH VIDEO BACKGROUND -->
+    <header class="hero-bg h-screen flex items-center pt-20 relative overflow-hidden">
+        <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover">
+            <source src="https://videos.pexels.com/video-files/7424086/uhd_30fps.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        
+        <div class="max-w-7xl mx-auto px-6 text-center relative z-10">
+            <div class="max-w-2xl mx-auto">
+                <div class="inline-flex items-center gap-2 px-5 py-2 bg-cyan-900/80 text-cyan-300 text-xs font-bold tracking-widest rounded-full discount-badge mb-6">
+                    🎉 BOOK NOW & GET 10% INSTANT DISCOUNT
+                </div>
+                
+                <h1 class="logo-font text-6xl md:text-7xl font-bold leading-none mb-6 text-white">
+                    LOOK SHARP.<br>FEEL ARCTIC.
+                </h1>
+                <p class="text-xl text-zinc-300 mb-10">
+                    Premium Men's Grooming by Mr. Vinod Chouhan<br>
+                    Railway Station Road, Jodhpur
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#book" 
+                       class="bg-white text-black font-semibold text-lg px-10 py-5 rounded-2xl hover:bg-cyan-400 hover:text-white transition flex items-center justify-center gap-3">
+                        <i class="fa-solid fa-calendar"></i>
+                        BOOK APPOINTMENT (10% OFF)
+                    </a>
+                    
+                    <a href="https://wa.me/919413872260" target="_blank"
+                       class="border border-white/70 hover:border-cyan-400 font-semibold text-lg px-8 py-5 rounded-2xl transition flex items-center justify-center gap-3">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                        WHATSAPP NOW
+                    </a>
+                </div>
+                
+                <div class="mt-12 text-sm text-zinc-400 flex items-center justify-center gap-8">
+                    <div>📍 Inside Abdullah Building, Railway Station Road, Jodhpur 342001</div>
+                    <div class="h-1 w-1 bg-cyan-400 rounded-full"></div>
+                    <div>10:00 AM – 8:00 PM • 9413872260</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-24 bg-zinc-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="px-5 py-2 bg-cyan-900 text-cyan-400 text-xs tracking-widest rounded-full">10% DISCOUNT ON EVERY BOOKING</span>
+                <h2 class="text-5xl font-bold mt-4">Our Signature Services</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Updated prices -->
+                <div class="service-card bg-zinc-950 border border-zinc-800 rounded-3xl overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1580618672595-0c2c8e6c7f0a" class="w-full h-56 object-cover" alt="Haircut">
+                    <div class="p-8">
+                        <div class="flex justify-between">
+                            <div>
+                                <h3 class="text-2xl font-semibold">Classic Haircut</h3>
+                                <p class="text-zinc-400">Fade, Taper, Scissor Cut</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="line-through text-zinc-500 text-xl">₹150</span>
+                                <span class="text-3xl font-bold text-cyan-400 block">₹100</span>
+                            </div>
+                        </div>
+                        <button onclick="quickBook('Classic Haircut - ₹100')" 
+                                class="mt-6 w-full py-4 bg-white text-black rounded-2xl font-medium hover:bg-cyan-400">Book Now (10% OFF)</button>
+                    </div>
+                </div>
+
+                <div class="service-card bg-zinc-950 border border-zinc-800 rounded-3xl overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1610564558732-a36a0f8c4c8c" class="w-full h-56 object-cover" alt="Beard">
+                    <div class="p-8">
+                        <div class="flex justify-between">
+                            <div>
+                                <h3 class="text-2xl font-semibold">Beard Trim + Style</h3>
+                                <p class="text-zinc-400">Hot Towel + Shaping</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-3xl font-bold text-cyan-400">₹250</span>
+                            </div>
+                        </div>
+                        <button onclick="quickBook('Beard Trim + Style - ₹250')" 
+                                class="mt-6 w-full py-4 bg-white text-black rounded-2xl font-medium hover:bg-cyan-400">Book Now (10% OFF)</button>
+                    </div>
+                </div>
+
+                <div class="service-card bg-zinc-950 border border-zinc-800 rounded-3xl overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b" class="w-full h-56 object-cover" alt="Shave">
+                    <div class="p-8">
+                        <div class="flex justify-between">
+                            <div>
+                                <h3 class="text-2xl font-semibold">Luxury Clean Shave</h3>
+                                <p class="text-zinc-400">Straight Razor Experience</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="line-through text-zinc-500 text-xl">₹900</span>
+                                <span class="text-3xl font-bold text-cyan-400 block">₹800</span>
+                            </div>
+                        </div>
+                        <button onclick="quickBook('Luxury Clean Shave - ₹800')" 
+                                class="mt-6 w-full py-4 bg-white text-black rounded-2xl font-medium hover:bg-cyan-400">Book Now (10% OFF)</button>
+                    </div>
+                </div>
+
+                <!-- More services from Instagram -->
+                <div class="service-card bg-zinc-950 border border-zinc-800 rounded-3xl overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a9e" class="w-full h-56 object-cover" alt="Hair Spa">
+                    <div class="p-8">
+                        <div class="flex justify-between">
+                            <div>
+                                <h3 class="text-2xl font-semibold">Hair Spa Treatment</h3>
+                                <p class="text-zinc-400">Deep Conditioning + Massage</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-3xl font-bold text-cyan-400">₹600</span>
+                            </div>
+                        </div>
+                        <button onclick="quickBook('Hair Spa Treatment - ₹600')" 
+                                class="mt-6 w-full py-4 bg-white text-black rounded-2xl font-medium hover:bg-cyan-400">Book Now (10% OFF)</button>
+                    </div>
+                </div>
+
+                <div class="service-card bg-zinc-950 border border-zinc-800 rounded-3xl overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348" class="w-full h-56 object-cover" alt="Facial">
+                    <div class="p-8">
+                        <div class="flex justify-between">
+                            <div>
+                                <h3 class="text-2xl font-semibold">Facial Glow Treatment</h3>
+                                <p class="text-zinc-400">Clear & Fresh Skin</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-3xl font-bold text-cyan-400">₹400</span>
+                            </div>
+                        </div>
+                        <button onclick="quickBook('Facial Glow Treatment - ₹400')" 
+                                class="mt-6 w-full py-4 bg-white text-black rounded-2xl font-medium hover:bg-cyan-400">Book Now (10% OFF)</button>
+                    </div>
+                </div>
+
+                <div class="service-card bg-zinc-950 border border-zinc-800 rounded-3xl overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1621600411688-5e4f4c1e8e3e" class="w-full h-56 object-cover" alt="Combo">
+                    <div class="p-8">
+                        <div class="flex justify-between">
+                            <div>
+                                <h3 class="text-2xl font-semibold">Haircut + Beard Combo</h3>
+                                <p class="text-zinc-400">Most Popular</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-3xl font-bold text-cyan-400">₹850</span>
+                            </div>
+                        </div>
+                        <button onclick="quickBook('Haircut + Beard Combo - ₹850')" 
+                                class="mt-6 w-full py-4 bg-white text-black rounded-2xl font-medium hover:bg-cyan-400">Book Now (10% OFF)</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT OWNER -->
+    <section id="about" class="py-24 bg-black">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <!-- REPLACE WITH YOUR OWNER PHOTO -->
+                <img src="https://i.ibb.co/your-owner-photo-link-here/papa.jpg" 
+                     class="rounded-3xl shadow-2xl w-full" alt="Mr. Vinod Chouhan">
+                <!-- Upload "papa .jpeg" to imgbb.com and replace the link above -->
+            </div>
+            
+            <div>
+                <span class="text-cyan-400 text-sm font-medium">MEET THE OWNER</span>
+                <h2 class="text-5xl font-bold mt-3">Mr. Vinod Chouhan</h2>
+                <p class="mt-8 text-lg text-zinc-300 leading-relaxed">
+                    15+ years of expertise in men's grooming. Arctic Men's Salon is Jodhpur's go-to destination for premium haircuts, beard styling & luxury treatments. 
+                    Our style enhances your smile!
+                </p>
+                <div class="mt-10 flex gap-8">
+                    <div>
+                        <div class="font-medium text-cyan-400">SERVICES</div>
+                        <ul class="mt-4 space-y-3 text-zinc-400">
+                            <li>✔ Precision Haircuts (₹100)</li>
+                            <li>✔ Luxury Clean Shave (₹800)</li>
+                            <li>✔ Beard Sculpting</li>
+                            <li>✔ Hair Spa & Facial</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="font-medium text-cyan-400">WHY US</div>
+                        <p class="mt-4 text-zinc-400">
+                            Sterilized tools • 10% discount on every online booking • Hygienic & modern salon
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="py-24 bg-zinc-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-12">Real Transformations</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+                <img src="https://picsum.photos/id/1015/600/600" class="rounded-3xl" alt="Haircut 1">
+                <img src="https://picsum.photos/id/29/600/600" class="rounded-3xl" alt="Beard 1">
+                <img src="https://picsum.photos/id/160/600/600" class="rounded-3xl" alt="Salon 1">
+                <img src="https://picsum.photos/id/201/600/600" class="rounded-3xl" alt="Shave">
+                <img src="https://picsum.photos/id/64/600/600" class="rounded-3xl" alt="Haircut 2">
+                <img src="https://picsum.photos/id/29/600/600" class="rounded-3xl" alt="Beard 2">
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOKING SECTION (Main Function) -->
+    <section id="book" class="py-24 bg-black">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="bg-zinc-900 rounded-3xl p-12 border border-cyan-900">
+                <div class="text-center mb-10">
+                    <span class="discount-badge inline-flex px-6 py-2 bg-emerald-600 text-white text-sm font-bold rounded-full">10% DISCOUNT APPLIED ON BOOKING</span>
+                    <h2 class="text-5xl font-bold mt-6">Instant Appointment</h2>
+                </div>
+                
+                <form id="bookingForm" class="space-y-8">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm mb-2">Full Name</label>
+                            <input type="text" id="name" required class="w-full bg-zinc-950 border border-zinc-700 rounded-2xl px-6 py-5">
+                        </div>
+                        <div>
+                            <label class="block text-sm mb-2">Phone</label>
+                            <input type="tel" id="phone" value="9413872260" required class="w-full bg-zinc-950 border border-zinc-700 rounded-2xl px-6 py-5">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm mb-2">Service</label>
+                        <select id="service" required class="w-full bg-zinc-950 border border-zinc-700 rounded-2xl px-6 py-5">
+                            <option value="">Choose service...</option>
+                            <option value="Classic Haircut - ₹100">Classic Haircut - ₹100</option>
+                            <option value="Beard Trim + Style - ₹250">Beard Trim + Style - ₹250</option>
+                            <option value="Luxury Clean Shave - ₹800">Luxury Clean Shave - ₹800</option>
+                            <option value="Hair Spa Treatment - ₹600">Hair Spa Treatment - ₹600</option>
+                            <option value="Facial Glow Treatment - ₹400">Facial Glow Treatment - ₹400</option>
+                            <option value="Haircut + Beard Combo - ₹850">Haircut + Beard Combo - ₹850</option>
+                        </select>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm mb-2">Preferred Date</label>
+                            <input type="date" id="date" required class="w-full bg-zinc-950 border border-zinc-700 rounded-2xl px-6 py-5">
+                        </div>
+                        <div>
+                            <label class="block text-sm mb-2">Time</label>
+                            <select id="time" required class="w-full bg-zinc-950 border border-zinc-700 rounded-2xl px-6 py-5">
+                                <option value="">Select time</option>
+                                <option value="10:00 AM">10:00 AM</option>
+                                <option value="11:00 AM">11:00 AM</option>
+                                <option value="12:00 PM">12:00 PM</option>
+                                <option value="2:00 PM">02:00 PM</option>
+                                <option value="4:00 PM">04:00 PM</option>
+                                <option value="6:00 PM">06:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="w-full py-7 bg-cyan-500 text-black font-bold text-xl rounded-3xl">
+                        CONFIRM BOOKING (10% OFF Applied)
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT + MAP -->
+    <section id="contact" class="py-24 bg-zinc-900">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16">
+            <div>
+                <h2 class="text-5xl font-bold">Visit Arctic Men's Salon</h2>
+                <div class="mt-10 space-y-8 text-lg">
+                    <div>📍 Inside Abdullah Building, Railway Station Road, Jodhpur, Rajasthan 342001</div>
+                    <div>📞 <a href="tel:9413872260" class="text-cyan-400">9413872260</a></div>
+                    <a href="https://wa.me/919413872260" target="_blank" class="inline-block bg-green-600 px-8 py-4 rounded-2xl text-lg">WhatsApp for Booking</a>
+                </div>
+            </div>
+            <iframe src="https://www.google.com/maps?q=Inside+Abdullah+Building,+Railway+Station+Road,+Jodhpur&amp;output=embed" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-12 text-center text-sm text-zinc-500">
+        <p>© 2026 Arctic Men's Salon • Mr. Vinod Chouhan • Jodhpur</p>
+        <p class="mt-2">Phone: 9413872260 • 10% Discount on Every Appointment</p>
+    </footer>
+
+    <!-- SUCCESS MODAL -->
+    <div id="successModal" class="hidden fixed inset-0 bg-black/90 flex items-center justify-center z-[9999]">
+        <div class="bg-zinc-900 rounded-3xl p-10 max-w-md text-center">
+            <i class="fa-solid fa-circle-check text-7xl text-emerald-400 mb-6"></i>
+            <h3 class="text-3xl font-bold">Booking Confirmed!</h3>
+            <p class="mt-4 text-zinc-400" id="modalDetails"></p>
+            <p class="text-emerald-400 mt-6">10% discount applied. See you soon!</p>
+            <button onclick="closeModal()" class="mt-8 w-full py-5 bg-white text-black rounded-2xl font-bold">DONE</button>
+        </div>
+    </div>
+
+    <script>
+        function quickBook(service) {
+            document.getElementById('service').value = service;
+            document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const details = `
+                Name: ${document.getElementById('name').value}<br>
+                Service: ${document.getElementById('service').value}<br>
+                Date: ${document.getElementById('date').value} at ${document.getElementById('time').value}<br>
+                <strong>10% DISCOUNT APPLIED ✅</strong>
+            `;
+            document.getElementById('modalDetails').innerHTML = details;
+            document.getElementById('successModal').classList.remove('hidden');
+            this.reset();
+        });
+        
+        function closeModal() {
+            document.getElementById('successModal').classList.add('hidden');
+        }
+        
+        // Set today's date minimum
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('date').min = today;
+        
+        console.log('%c✅ Arctic Men\'s Salon Website Ready! Video background + 10% discount live.', 'color:#22d3ee;font-weight:bold');
+    </script>
+</body>
+</html>
